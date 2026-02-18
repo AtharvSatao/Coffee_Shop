@@ -1,0 +1,98 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Testimonials | Brew Haven Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Brew Haven Coffee Shop</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="testimonials-section">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial">
+      <p>"The best coffee in town! Friendly staff and cozy vibes."</p>
+      <span>- Priya S.</span>
+    </div>
+    <div class="testimonial">
+      <p>"Love the pastries, especially the croissants. Great spot to work or relax."</p>
+      <span>- Arjun R.</span>
+    </div>
+    <div class="testimonial">
+      <p>"Brew Haven is my daily stop. Fast Wi-Fi, great coffee, and always a smile."</p>
+      <span>- Neha M.</span>
+    </div>
+  </section>
+  <footer class="main-footer">
+    &copy; 2025 Brew Haven Coffee Shop. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+<?php
+session_start();
+if (!isset($_SESSION['loggedin'])) {
+    header("Location: register.html");
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Testimonials - Brew Haven Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>Brew Haven Coffee Shop</h1></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="testimonials.html" class="active">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html">Register/Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="testimonials-section">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial">
+            <p>The best coffee in town! Friendly staff and cozy vibes.</p>
+            <span>- Priya S.</span>
+        </div>
+        <div class="testimonial">
+            <p>Love the pastries, especially the croissants. Great spot to work or relax.</p>
+            <span>- Arjun R.</span>
+        </div>
+        <div class="testimonial">
+            <p>Brew Haven is my daily stop. Fast Wi-Fi, great coffee, and always a smile.</p>
+            <span>- Neha M.</span>
+        </div>
+    </section>
+    <footer class="main-footer">
+        &copy; 2025 Brew Haven Coffee Shop. All rights reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

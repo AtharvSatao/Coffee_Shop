@@ -1,0 +1,81 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home - Brew Haven Coffee Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1> Brew Haven Coffee Shop</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="home-section">
+    <h2>Welcome to Brew Haven Coffee Shop</h2>
+    <p>Your neighborhood destination for handcrafted coffee, fresh pastries, and a warm, inviting atmosphere!</p>
+    <img src="Coffee Shop Banner.jpg" alt="Coffee Shop Banner" class="banner-img">
+    <a href="menu.html" class="shop-btn">☕ View Menu</a>
+  </section>
+
+  <footer class="main-footer">
+    &copy; 2025 Cosy Cup Coffee Shop. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+<?php
+session_start();
+if (!isset($_SESSION['loggedin'])) {
+    header("Location: register.html");
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Brew Haven Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>Brew Haven Coffee Shop</h1></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html">Register/Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="home-section">
+        <h2>Welcome to Brew Haven Coffee Shop</h2>
+        <p>Your neighborhood destination for handcrafted coffee, fresh pastries, and a warm, inviting atmosphere!</p>
+        <img src="Coffee Shop Banner.jpg" alt="Coffee Shop Banner" class="banner-img">
+        <a href="menu.html" class="shop-btn">View Menu</a>
+    </section>
+    <footer class="main-footer">
+        &copy; 2025 Brew Haven Coffee Shop. All rights reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,127 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu | Brew Haven Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>Brew Haven Coffee Shop</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="espresso.webp" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>₹120</p>
+      </div>
+      <div class="menu-item">
+        <img src="latte.webp" alt="Latte">
+        <h3>Latte</h3>
+        <p>₹170</p>
+      </div>
+      <div class="menu-item">
+        <img src="cappuccino.webp" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>₹160</p>
+      </div>
+      <div class="menu-item">
+        <img src="mocha.webp" alt="Mocha">
+        <h3>Mocha</h3>
+        <p>₹180</p>
+      </div>
+      <div class="menu-item">
+        <img src="americano.webp" alt="Americano">
+        <h3>Americano</h3>
+        <p>₹150</p>
+      </div>
+      <div class="menu-item">
+        <img src="coldbrew.webp" alt="Cold Brew">
+        <h3>Cold Brew</h3>
+        <p>₹200</p>
+      </div>
+      <div class="menu-item">
+        <img src="muffin.webp" alt="Muffin">
+        <h3>Blueberry Muffin</h3>
+        <p>₹100</p>
+      </div>
+      <div class="menu-item">
+        <img src="croissant.webp" alt="Croissant">
+        <h3>Croissant</h3>
+        <p>₹90</p>
+      </div>
+
+    </div>
+  </section>
+  <footer class="main-footer">
+    &copy; 2025 Brew Haven Coffee Shop. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html> -->
+<?php
+session_start();
+if (!isset($_SESSION['loggedin'])) {
+    header("Location: register.html");
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu - Brew Haven Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>Brew Haven Coffee Shop</h1></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html">Register/Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="menu-section">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <!-- Example items, expand as needed -->
+            <div class="menu-item">
+                <img src="espresso.webp" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>₹120</p>
+            </div>
+            <div class="menu-item">
+                <img src="latte.webp" alt="Latte">
+                <h3>Latte</h3>
+                <p>₹170</p>
+            </div>
+        </div>
+    </section>
+    <footer class="main-footer">
+        &copy; 2025 Brew Haven Coffee Shop. All rights reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

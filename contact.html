@@ -1,0 +1,47 @@
+<?php
+session_start();
+if (!isset($_SESSION['loggedin'])) {
+    header("Location: register.html");
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Brew Haven Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>Brew Haven Coffee Shop</h1></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="register.html">Register/Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="centered-container">
+        <div class="form-box">
+            <h2>Contact Us</h2>
+            <form id="contact-form" action="contact.php" method="POST" onsubmit="return validateContactForm();">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" name="contact_submit">Send Message</button>
+            </form>
+            <div id="form-response"></div>
+        </div>
+    </div>
+    <footer class="main-footer">
+        &copy; 2025 Brew Haven Coffee Shop. All rights reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
